@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://dailytools-hub.vercel.app/</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/image-tools</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/text-tools</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/calculators</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/converters</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/developer-tools</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/categories/generators</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/image-compressor</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/image-resizer</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/jpg-to-png</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/word-counter</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/case-converter</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/remove-duplicate-lines</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/age-calculator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/percentage-calculator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/bmi-calculator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/length-converter</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/temperature-converter</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/json-formatter</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/uuid-generator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/password-generator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/tools/qr-code-generator</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/about</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/contact</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/privacy</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/terms</loc></url>
+  <url><loc>https://dailytools-hub.vercel.app/cookies</loc></url>
+</urlset>

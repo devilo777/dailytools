@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JSON Formatter Online - DailyTools Hub</title>
+  <meta name="description" content="Format, validate and minify JSON instantly in your browser. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/json-formatter" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="JSON Formatter Online - DailyTools Hub" />
+  <meta property="og:description" content="Format, validate and minify JSON instantly in your browser. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/json-formatter" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON Formatter", "description": "Format, validate and minify JSON instantly in your browser.", "url": "https://dailytools-hub.vercel.app/tools/json-formatter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this tool validate my JSON?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it checks whether the JSON is syntactically valid and shows an error message if it isn't."}}, {"@type": "Question", "name": "Is my JSON data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No, formatting and validation happen locally in your browser."}}, {"@type": "Question", "name": "What indentation does the formatter use?", "acceptedAnswer": {"@type": "Answer", "text": "Two spaces per level, a common convention for readable JSON."}}, {"@type": "Question", "name": "Can I format very large JSON files?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, though extremely large files may be slower depending on your device."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Developer Tools", "item": "https://dailytools-hub.vercel.app/categories/developer-tools"}, {"@type": "ListItem", "position": 3, "name": "JSON Formatter", "item": "https://dailytools-hub.vercel.app/tools/json-formatter"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/developer-tools/index.html">Developer Tools</a> <span class="crumb-sep">/</span> <span aria-current="page">JSON Formatter</span></nav>
+      <h1>JSON Formatter</h1>
+      <p class="lead-text">JSON Formatter takes messy or minified JSON and formats it with readable indentation, or minifies it down to a single line. It also validates the JSON and reports syntax errors clearly.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <textarea id="jf-input" class="textarea-input code-font" rows="10" placeholder='{"example": "Paste your JSON here"}'></textarea>
+        <div class="button-row">
+          <button id="jf-format" class="btn-primary">Format</button>
+          <button id="jf-minify" class="btn-secondary">Minify</button>
+          <button id="jf-copy" class="btn-secondary">Copy</button>
+        </div>
+        <div id="jf-error" class="error-text"></div>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use JSON Formatter</h2>
+        <ol class="styled-list"><li>Paste your JSON into the input box.</li><li>Click Format to pretty-print it, or Minify to compress it.</li><li>If the JSON is invalid, an error message explains what to fix.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Format with readable indentation</li><li>Minify to a single line</li><li>Clear validation error messages</li><li>Runs entirely in your browser</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use JSON Formatter</h2>
+        <ul class="styled-list"><li>Debugging an API response</li><li>Cleaning up a config file</li><li>Minifying JSON before sending it over a network</li><li>Learning how JSON is structured</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does this tool validate my JSON?</summary>
+          <p>Yes, it checks whether the JSON is syntactically valid and shows an error message if it isn't.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my JSON data uploaded anywhere?</summary>
+          <p>No, formatting and validation happen locally in your browser.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What indentation does the formatter use?</summary>
+          <p>Two spaces per level, a common convention for readable JSON.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I format very large JSON files?</summary>
+          <p>Yes, though extremely large files may be slower depending on your device.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/password-generator/index.html">
+          <div class="tool-card-icon">✨</div>
+          <h3>Password Generator</h3>
+          <p>Generate strong, random passwords using secure browser randomness.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/uuid-generator/index.html">
+          <div class="tool-card-icon">💻</div>
+          <h3>UUID Generator</h3>
+          <p>Generate random UUID v4 identifiers instantly.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const input = document.getElementById('jf-input');
+      const error = document.getElementById('jf-error');
+      document.getElementById('jf-format').addEventListener('click', function(){
+        try{
+          const parsed = JSON.parse(input.value);
+          input.value = JSON.stringify(parsed, null, 2);
+          error.textContent = '';
+        }catch(e){ error.textContent = 'Invalid JSON: ' + e.message; }
+      });
+      document.getElementById('jf-minify').addEventListener('click', function(){
+        try{
+          const parsed = JSON.parse(input.value);
+          input.value = JSON.stringify(parsed);
+          error.textContent = '';
+        }catch(e){ error.textContent = 'Invalid JSON: ' + e.message; }
+      });
+      document.getElementById('jf-copy').addEventListener('click', function(){
+        input.select();
+        navigator.clipboard.writeText(input.value);
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JPG to PNG Converter Online - DailyTools Hub</title>
+  <meta name="description" content="Convert a JPG image to PNG format for free, in your browser. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/jpg-to-png" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="JPG to PNG Converter Online - DailyTools Hub" />
+  <meta property="og:description" content="Convert a JPG image to PNG format for free, in your browser. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/jpg-to-png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JPG to PNG Converter", "description": "Convert a JPG image to PNG format for free, in your browser.", "url": "https://dailytools-hub.vercel.app/tools/jpg-to-png", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does converting JPG to PNG add transparency?", "acceptedAnswer": {"@type": "Answer", "text": "No. Converting a JPG to PNG keeps the same visible background \u2014 it does not remove or add transparency by itself."}}, {"@type": "Question", "name": "Will the PNG file be larger than the JPG?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes, since PNG is a lossless format and tends to produce larger files than JPG."}}, {"@type": "Question", "name": "Is this tool free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no limit on conversions."}}, {"@type": "Question", "name": "Is my image uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No, the conversion happens locally using the Canvas API."}}, {"@type": "Question", "name": "Can I convert multiple images at once?", "acceptedAnswer": {"@type": "Answer", "text": "Currently this tool converts one image at a time."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Image Tools", "item": "https://dailytools-hub.vercel.app/categories/image-tools"}, {"@type": "ListItem", "position": 3, "name": "JPG to PNG Converter", "item": "https://dailytools-hub.vercel.app/tools/jpg-to-png"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/image-tools/index.html">Image Tools</a> <span class="crumb-sep">/</span> <span aria-current="page">JPG to PNG Converter</span></nav>
+      <h1>JPG to PNG Converter</h1>
+      <p class="lead-text">JPG to PNG Converter turns a JPG or JPEG photo into a PNG file. PNG supports transparency and lossless quality, which makes it a common choice for logos, graphics and screenshots.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-grid">
+        <div class="tool-panel">
+          <label class="field-label" for="jp-file">Choose a JPG image</label>
+          <input id="jp-file" type="file" accept="image/jpeg" class="file-input" />
+          <div id="jp-status" class="hint-text">No image selected yet.</div>
+          <button id="jp-download" class="btn-primary" disabled>Download PNG</button>
+        </div>
+        <div class="tool-panel preview-panel">
+          <div class="preview-box"><img id="jp-preview" alt="Preview" /></div>
+        </div>
+      </div>
+      <canvas id="jp-canvas" style="display:none"></canvas>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use JPG to PNG Converter</h2>
+        <ol class="styled-list"><li>Upload a JPG or JPEG image.</li><li>The tool converts it to PNG automatically.</li><li>Preview the converted image.</li><li>Click Download to save it as a .png file.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Free, unlimited conversions</li><li>Runs locally in your browser</li><li>No quality loss during conversion</li><li>Instant preview</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use JPG to PNG Converter</h2>
+        <ul class="styled-list"><li>Preparing a graphic that needs a transparent background later</li><li>Getting a lossless copy of a photo for editing</li><li>Meeting a platform's requirement for PNG uploads</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does converting JPG to PNG add transparency?</summary>
+          <p>No. Converting a JPG to PNG keeps the same visible background — it does not remove or add transparency by itself.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will the PNG file be larger than the JPG?</summary>
+          <p>Usually yes, since PNG is a lossless format and tends to produce larger files than JPG.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this tool free?</summary>
+          <p>Yes, with no limit on conversions.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my image uploaded anywhere?</summary>
+          <p>No, the conversion happens locally using the Canvas API.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I convert multiple images at once?</summary>
+          <p>Currently this tool converts one image at a time.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/image-compressor/index.html">
+          <div class="tool-card-icon">🖼</div>
+          <h3>Image Compressor</h3>
+          <p>Reduce JPG, PNG and WebP file size before you upload or send them.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/image-resizer/index.html">
+          <div class="tool-card-icon">🖼</div>
+          <h3>Image Resizer</h3>
+          <p>Resize any image to exact pixel dimensions, right in your browser.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const fileInput = document.getElementById('jp-file');
+      const status = document.getElementById('jp-status');
+      const downloadBtn = document.getElementById('jp-download');
+      const preview = document.getElementById('jp-preview');
+      const canvas = document.getElementById('jp-canvas');
+      let blobUrl = null;
+      fileInput.addEventListener('change', function(e){
+        const file = e.target.files[0];
+        if(!file) return;
+        const reader = new FileReader();
+        reader.onload = function(ev){
+          const img = new Image();
+          img.onload = function(){
+            canvas.width = img.naturalWidth;
+            canvas.height = img.naturalHeight;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img,0,0);
+            canvas.toBlob(function(blob){
+              if(blobUrl) URL.revokeObjectURL(blobUrl);
+              blobUrl = URL.createObjectURL(blob);
+              preview.src = blobUrl;
+              status.textContent = 'Converted successfully. Ready to download.';
+              downloadBtn.disabled = false;
+              downloadBtn.onclick = function(){
+                const a = document.createElement('a');
+                a.href = blobUrl;
+                a.download = 'converted-image.png';
+                a.click();
+              };
+            }, 'image/png');
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

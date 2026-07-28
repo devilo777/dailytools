@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMI Calculator Online - DailyTools Hub</title>
+  <meta name="description" content="Calculate Body Mass Index using metric or imperial units. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/bmi-calculator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="BMI Calculator Online - DailyTools Hub" />
+  <meta property="og:description" content="Calculate Body Mass Index using metric or imperial units. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/bmi-calculator" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI Calculator", "description": "Calculate Body Mass Index using metric or imperial units.", "url": "https://dailytools-hub.vercel.app/tools/bmi-calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is BMI a complete measure of health?", "acceptedAnswer": {"@type": "Answer", "text": "No. BMI is a simple screening measure and does not account for muscle mass, bone density, body composition or overall health. It should not be used as a diagnosis."}}, {"@type": "Question", "name": "What do the BMI categories mean?", "acceptedAnswer": {"@type": "Answer", "text": "Common reference ranges are Underweight (below 18.5), Normal (18.5\u201324.9), Overweight (25\u201329.9), and Obesity (30 and above), though healthy ranges can vary by individual."}}, {"@type": "Question", "name": "Should I make health decisions based on this alone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Speak with a doctor or qualified professional for personalized health guidance."}}, {"@type": "Question", "name": "Is my data saved?", "acceptedAnswer": {"@type": "Answer", "text": "No, calculations happen locally in your browser."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://dailytools-hub.vercel.app/categories/calculators"}, {"@type": "ListItem", "position": 3, "name": "BMI Calculator", "item": "https://dailytools-hub.vercel.app/tools/bmi-calculator"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/calculators/index.html">Calculators</a> <span class="crumb-sep">/</span> <span aria-current="page">BMI Calculator</span></nav>
+      <h1>BMI Calculator</h1>
+      <p class="lead-text">BMI Calculator estimates Body Mass Index from your height and weight, using either metric (cm/kg) or imperial (ft-in/lb) units, and shows which general category the result falls into.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <div class="button-row">
+          <button class="btn-secondary unit-btn active" data-unit="metric">Metric (cm/kg)</button>
+          <button class="btn-secondary unit-btn" data-unit="imperial">Imperial (ft-in/lb)</button>
+        </div>
+        <div id="bmi-metric-fields" class="field-row two-col">
+          <div><label class="field-label">Height (cm)</label><input id="bmi-height-cm" type="number" class="text-input" /></div>
+          <div><label class="field-label">Weight (kg)</label><input id="bmi-weight-kg" type="number" class="text-input" /></div>
+        </div>
+        <div id="bmi-imperial-fields" class="field-row two-col" style="display:none">
+          <div><label class="field-label">Height (ft)</label><input id="bmi-height-ft" type="number" class="text-input" /></div>
+          <div><label class="field-label">Height (in)</label><input id="bmi-height-in" type="number" class="text-input" /></div>
+          <div><label class="field-label">Weight (lb)</label><input id="bmi-weight-lb" type="number" class="text-input" /></div>
+        </div>
+        <button id="bmi-run" class="btn-primary">Calculate BMI</button>
+        <div id="bmi-result" class="result-box"></div>
+        <p class="hint-text">This is a general estimate, not medical advice. Consult a healthcare professional for personalized guidance.</p>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use BMI Calculator</h2>
+        <ol class="styled-list"><li>Choose metric or imperial units.</li><li>Enter your height and weight.</li><li>Click Calculate BMI to see your result and category.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Metric and imperial unit support</li><li>Instant BMI category</li><li>No account required</li><li>Clear, simple result</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use BMI Calculator</h2>
+        <ul class="styled-list"><li>Getting a general sense of body mass index</li><li>Tracking BMI over time alongside other health metrics</li><li>Quick reference during a fitness or nutrition check-in</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is BMI a complete measure of health?</summary>
+          <p>No. BMI is a simple screening measure and does not account for muscle mass, bone density, body composition or overall health. It should not be used as a diagnosis.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What do the BMI categories mean?</summary>
+          <p>Common reference ranges are Underweight (below 18.5), Normal (18.5–24.9), Overweight (25–29.9), and Obesity (30 and above), though healthy ranges can vary by individual.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Should I make health decisions based on this alone?</summary>
+          <p>No. Speak with a doctor or qualified professional for personalized health guidance.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my data saved?</summary>
+          <p>No, calculations happen locally in your browser.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/age-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>Age Calculator</h3>
+          <p>Find your exact age in years, months and days from your birth date.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/percentage-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>Percentage Calculator</h3>
+          <p>Calculate percentages, percentage change and percentage of a number.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      let unit = 'metric';
+      document.querySelectorAll('.unit-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          document.querySelectorAll('.unit-btn').forEach(b=>b.classList.remove('active'));
+          btn.classList.add('active');
+          unit = btn.getAttribute('data-unit');
+          document.getElementById('bmi-metric-fields').style.display = unit==='metric' ? 'grid' : 'none';
+          document.getElementById('bmi-imperial-fields').style.display = unit==='imperial' ? 'grid' : 'none';
+        });
+      });
+      document.getElementById('bmi-run').addEventListener('click', function(){
+        let bmi;
+        if(unit==='metric'){
+          const h = parseFloat(document.getElementById('bmi-height-cm').value)/100;
+          const w = parseFloat(document.getElementById('bmi-weight-kg').value);
+          bmi = w/(h*h);
+        } else {
+          const ft = parseFloat(document.getElementById('bmi-height-ft').value)||0;
+          const inch = parseFloat(document.getElementById('bmi-height-in').value)||0;
+          const totalIn = ft*12+inch;
+          const w = parseFloat(document.getElementById('bmi-weight-lb').value);
+          bmi = 703*w/(totalIn*totalIn);
+        }
+        const result = document.getElementById('bmi-result');
+        if(!bmi || isNaN(bmi) || !isFinite(bmi)){ result.textContent='Enter valid height and weight.'; return; }
+        let category;
+        if(bmi<18.5) category='Underweight';
+        else if(bmi<25) category='Normal weight';
+        else if(bmi<30) category='Overweight';
+        else category='Obesity';
+        result.innerHTML = 'BMI: <strong>' + bmi.toFixed(1) + '</strong> — ' + category;
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

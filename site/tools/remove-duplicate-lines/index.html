@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remove Duplicate Lines Online - DailyTools Hub</title>
+  <meta name="description" content="Clean up a list by removing repeated lines instantly. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/remove-duplicate-lines" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="Remove Duplicate Lines Online - DailyTools Hub" />
+  <meta property="og:description" content="Clean up a list by removing repeated lines instantly. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/remove-duplicate-lines" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Remove Duplicate Lines", "description": "Clean up a list by removing repeated lines instantly.", "url": "https://dailytools-hub.vercel.app/tools/remove-duplicate-lines", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it ignore capitalization?", "acceptedAnswer": {"@type": "Answer", "text": "There is a case-insensitive option you can enable if 'Apple' and 'apple' should count as duplicates."}}, {"@type": "Question", "name": "Does it remove empty lines too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, blank lines are removed as part of the cleanup."}}, {"@type": "Question", "name": "Is my data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No, everything is processed locally in your browser."}}, {"@type": "Question", "name": "Does line order change?", "acceptedAnswer": {"@type": "Answer", "text": "No, the first occurrence of each line keeps its original position."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Text Tools", "item": "https://dailytools-hub.vercel.app/categories/text-tools"}, {"@type": "ListItem", "position": 3, "name": "Remove Duplicate Lines", "item": "https://dailytools-hub.vercel.app/tools/remove-duplicate-lines"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/text-tools/index.html">Text Tools</a> <span class="crumb-sep">/</span> <span aria-current="page">Remove Duplicate Lines</span></nav>
+      <h1>Remove Duplicate Lines</h1>
+      <p class="lead-text">Remove Duplicate Lines scans a block of text and removes any line that appears more than once, keeping the first occurrence. It's handy for cleaning lists, email addresses or log files.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <textarea id="rd-text" class="textarea-input" rows="8" placeholder="Paste your list, one item per line..."></textarea>
+        <label class="checkbox-row"><input id="rd-ci" type="checkbox" /> Case-insensitive matching</label>
+        <div class="button-row">
+          <button id="rd-run" class="btn-primary">Remove Duplicates</button>
+          <button id="rd-copy" class="btn-secondary">Copy result</button>
+        </div>
+        <div id="rd-info" class="hint-text"></div>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use Remove Duplicate Lines</h2>
+        <ol class="styled-list"><li>Paste your list into the input box.</li><li>Click Remove Duplicates.</li><li>Copy or review the cleaned result.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Keeps the first occurrence of each line</li><li>Optional case-insensitive matching</li><li>Trims extra blank lines</li><li>Works entirely in your browser</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use Remove Duplicate Lines</h2>
+        <ul class="styled-list"><li>Cleaning a mailing list before import</li><li>De-duplicating a list of keywords or tags</li><li>Tidying up log files or CSV exports</li><li>Preparing a unique list of URLs</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does it ignore capitalization?</summary>
+          <p>There is a case-insensitive option you can enable if 'Apple' and 'apple' should count as duplicates.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does it remove empty lines too?</summary>
+          <p>Yes, blank lines are removed as part of the cleanup.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my data uploaded anywhere?</summary>
+          <p>No, everything is processed locally in your browser.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does line order change?</summary>
+          <p>No, the first occurrence of each line keeps its original position.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/case-converter/index.html">
+          <div class="tool-card-icon">📝</div>
+          <h3>Case Converter</h3>
+          <p>Convert text to UPPERCASE, lowercase, Title Case or Sentence case.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/word-counter/index.html">
+          <div class="tool-card-icon">📝</div>
+          <h3>Word Counter</h3>
+          <p>Count words, characters, sentences and paragraphs as you type.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const text = document.getElementById('rd-text');
+      const ci = document.getElementById('rd-ci');
+      const info = document.getElementById('rd-info');
+      document.getElementById('rd-run').addEventListener('click', function(){
+        const lines = text.value.split(/\n/).filter(l => l.trim().length>0);
+        const seen = new Set();
+        const result = [];
+        lines.forEach(function(line){
+          const key = ci.checked ? line.trim().toLowerCase() : line.trim();
+          if(!seen.has(key)){ seen.add(key); result.push(line); }
+        });
+        const removed = lines.length - result.length;
+        text.value = result.join('\n');
+        info.textContent = removed + ' duplicate line(s) removed.';
+      });
+      document.getElementById('rd-copy').addEventListener('click', function(){
+        text.select();
+        navigator.clipboard.writeText(text.value);
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

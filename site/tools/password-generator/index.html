@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator Online - DailyTools Hub</title>
+  <meta name="description" content="Generate strong, random passwords using secure browser randomness. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/password-generator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="Password Generator Online - DailyTools Hub" />
+  <meta property="og:description" content="Generate strong, random passwords using secure browser randomness. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/password-generator" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Password Generator", "description": "Generate strong, random passwords using secure browser randomness.", "url": "https://dailytools-hub.vercel.app/tools/password-generator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this password generator secure?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it uses the Web Crypto API's cryptographically secure random values rather than predictable random methods."}}, {"@type": "Question", "name": "Are generated passwords stored or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No, passwords are generated and displayed locally in your browser only."}}, {"@type": "Question", "name": "What's a good password length?", "acceptedAnswer": {"@type": "Answer", "text": "Longer is generally stronger \u2014 12 characters or more with mixed character types is a reasonable baseline."}}, {"@type": "Question", "name": "Should I reuse the same password across sites?", "acceptedAnswer": {"@type": "Answer", "text": "No, use a unique password for each account, ideally stored in a password manager."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Generators", "item": "https://dailytools-hub.vercel.app/categories/generators"}, {"@type": "ListItem", "position": 3, "name": "Password Generator", "item": "https://dailytools-hub.vercel.app/tools/password-generator"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/generators/index.html">Generators</a> <span class="crumb-sep">/</span> <span aria-current="page">Password Generator</span></nav>
+      <h1>Password Generator</h1>
+      <p class="lead-text">Password Generator creates strong, random passwords using your browser's cryptographically secure random number generator. Choose the length and which character types to include.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <div class="field-row">
+          <label class="field-label">Length: <span id="pg-length-val">16</span></label>
+          <input id="pg-length" type="range" min="6" max="64" value="16" />
+        </div>
+        <label class="checkbox-row"><input id="pg-upper" type="checkbox" checked /> Uppercase (A-Z)</label>
+        <label class="checkbox-row"><input id="pg-lower" type="checkbox" checked /> Lowercase (a-z)</label>
+        <label class="checkbox-row"><input id="pg-numbers" type="checkbox" checked /> Numbers (0-9)</label>
+        <label class="checkbox-row"><input id="pg-symbols" type="checkbox" checked /> Symbols (!@#$...)</label>
+        <button id="pg-run" class="btn-primary">Generate Password</button>
+        <div class="field-row">
+          <input id="pg-output" class="text-input code-font" readonly placeholder="Your password will appear here" />
+        </div>
+        <button id="pg-copy" class="btn-secondary">Copy</button>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use Password Generator</h2>
+        <ol class="styled-list"><li>Set your desired password length.</li><li>Choose which character types to include.</li><li>Click Generate.</li><li>Copy the password with one click.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Cryptographically secure randomness (not Math.random)</li><li>Adjustable length</li><li>Uppercase, lowercase, numbers and symbols toggles</li><li>One-click copy</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use Password Generator</h2>
+        <ul class="styled-list"><li>Creating a new account password</li><li>Generating a temporary password for testing</li><li>Replacing a weak or reused password</li><li>Generating passphrase-style credentials for shared tools</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is this password generator secure?</summary>
+          <p>Yes, it uses the Web Crypto API's cryptographically secure random values rather than predictable random methods.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are generated passwords stored or sent anywhere?</summary>
+          <p>No, passwords are generated and displayed locally in your browser only.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What's a good password length?</summary>
+          <p>Longer is generally stronger — 12 characters or more with mixed character types is a reasonable baseline.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Should I reuse the same password across sites?</summary>
+          <p>No, use a unique password for each account, ideally stored in a password manager.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/uuid-generator/index.html">
+          <div class="tool-card-icon">💻</div>
+          <h3>UUID Generator</h3>
+          <p>Generate random UUID v4 identifiers instantly.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/json-formatter/index.html">
+          <div class="tool-card-icon">💻</div>
+          <h3>JSON Formatter</h3>
+          <p>Format, validate and minify JSON instantly in your browser.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const lengthInput = document.getElementById('pg-length');
+      const lengthVal = document.getElementById('pg-length-val');
+      lengthInput.addEventListener('input', function(){ lengthVal.textContent = lengthInput.value; });
+      document.getElementById('pg-run').addEventListener('click', function(){
+        const sets = [];
+        if(document.getElementById('pg-upper').checked) sets.push('ABCDEFGHIJKLMNOPQRSTUVWXYZ');
+        if(document.getElementById('pg-lower').checked) sets.push('abcdefghijklmnopqrstuvwxyz');
+        if(document.getElementById('pg-numbers').checked) sets.push('0123456789');
+        if(document.getElementById('pg-symbols').checked) sets.push('!@#$%^&*()-_=+[]{}');
+        const output = document.getElementById('pg-output');
+        if(sets.length===0){ output.value=''; return; }
+        const all = sets.join('');
+        const len = parseInt(lengthInput.value);
+        const randomVals = new Uint32Array(len);
+        crypto.getRandomValues(randomVals);
+        let pw = '';
+        for(let i=0;i<len;i++){ pw += all[randomVals[i] % all.length]; }
+        output.value = pw;
+      });
+      document.getElementById('pg-copy').addEventListener('click', function(){
+        const output = document.getElementById('pg-output');
+        output.select();
+        navigator.clipboard.writeText(output.value);
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

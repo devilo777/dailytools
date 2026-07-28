@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Percentage Calculator Online - DailyTools Hub</title>
+  <meta name="description" content="Calculate percentages, percentage change and percentage of a number. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/percentage-calculator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="Percentage Calculator Online - DailyTools Hub" />
+  <meta property="og:description" content="Calculate percentages, percentage change and percentage of a number. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/percentage-calculator" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage Calculator", "description": "Calculate percentages, percentage change and percentage of a number.", "url": "https://dailytools-hub.vercel.app/tools/percentage-calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is percentage change calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It's calculated as ((new value \u2212 old value) / old value) \u00d7 100."}}, {"@type": "Question", "name": "Can I use negative numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculator supports negative values where mathematically valid."}}, {"@type": "Question", "name": "Is this suitable for financial decisions?", "acceptedAnswer": {"@type": "Answer", "text": "This tool gives a mathematical estimate only and is not financial advice."}}, {"@type": "Question", "name": "Does it round the result?", "acceptedAnswer": {"@type": "Answer", "text": "Results are shown to two decimal places for readability."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://dailytools-hub.vercel.app/categories/calculators"}, {"@type": "ListItem", "position": 3, "name": "Percentage Calculator", "item": "https://dailytools-hub.vercel.app/tools/percentage-calculator"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/calculators/index.html">Calculators</a> <span class="crumb-sep">/</span> <span aria-current="page">Percentage Calculator</span></nav>
+      <h1>Percentage Calculator</h1>
+      <p class="lead-text">Percentage Calculator handles the three most common percentage questions: finding a percentage of a number, finding what percentage one number is of another, and calculating percentage increase or decrease between two numbers.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <div class="button-row">
+          <button class="btn-secondary mode-btn active" data-mode="of">X% of Y</button>
+          <button class="btn-secondary mode-btn" data-mode="is">X is what % of Y</button>
+          <button class="btn-secondary mode-btn" data-mode="change">% change from X to Y</button>
+        </div>
+        <div class="field-row two-col">
+          <div><label class="field-label" id="pc-label-x">Percentage (X)</label><input id="pc-x" type="number" class="text-input" /></div>
+          <div><label class="field-label" id="pc-label-y">Of number (Y)</label><input id="pc-y" type="number" class="text-input" /></div>
+        </div>
+        <button id="pc-run" class="btn-primary">Calculate</button>
+        <div id="pc-result" class="result-box"></div>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use Percentage Calculator</h2>
+        <ol class="styled-list"><li>Choose the calculation mode.</li><li>Enter the required numbers.</li><li>View the result instantly.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Three calculation modes in one tool</li><li>Instant results</li><li>Works with decimals</li><li>No sign-up required</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use Percentage Calculator</h2>
+        <ul class="styled-list"><li>Working out a tip or discount</li><li>Checking a test score percentage</li><li>Finding percentage increase or decrease in sales, prices or metrics</li><li>Splitting a bill by percentage share</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>How is percentage change calculated?</summary>
+          <p>It's calculated as ((new value − old value) / old value) × 100.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use negative numbers?</summary>
+          <p>Yes, the calculator supports negative values where mathematically valid.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this suitable for financial decisions?</summary>
+          <p>This tool gives a mathematical estimate only and is not financial advice.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does it round the result?</summary>
+          <p>Results are shown to two decimal places for readability.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/age-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>Age Calculator</h3>
+          <p>Find your exact age in years, months and days from your birth date.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/bmi-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>BMI Calculator</h3>
+          <p>Calculate Body Mass Index using metric or imperial units.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      let mode = 'of';
+      const labelX = document.getElementById('pc-label-x');
+      const labelY = document.getElementById('pc-label-y');
+      const labels = {
+        of: ['Percentage (X)', 'Of number (Y)'],
+        is: ['Value (X)', 'Total (Y)'],
+        change: ['Original value (X)', 'New value (Y)']
+      };
+      document.querySelectorAll('.mode-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          document.querySelectorAll('.mode-btn').forEach(b=>b.classList.remove('active'));
+          btn.classList.add('active');
+          mode = btn.getAttribute('data-mode');
+          labelX.textContent = labels[mode][0];
+          labelY.textContent = labels[mode][1];
+        });
+      });
+      document.getElementById('pc-run').addEventListener('click', function(){
+        const x = parseFloat(document.getElementById('pc-x').value);
+        const y = parseFloat(document.getElementById('pc-y').value);
+        const result = document.getElementById('pc-result');
+        if(isNaN(x)||isNaN(y)){ result.textContent='Enter valid numbers.'; return; }
+        let out = '';
+        if(mode==='of'){ out = (x/100*y).toFixed(2) + ' is ' + x + '% of ' + y; }
+        else if(mode==='is'){ out = x + ' is ' + ((x/y)*100).toFixed(2) + '% of ' + y; }
+        else if(mode==='change'){
+          const change = ((y-x)/x*100);
+          out = 'Change from ' + x + ' to ' + y + ' is ' + change.toFixed(2) + '% (' + (change>=0?'increase':'decrease') + ')';
+        }
+        result.innerHTML = '<strong>' + out + '</strong>';
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

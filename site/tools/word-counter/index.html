@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Counter Online - DailyTools Hub</title>
+  <meta name="description" content="Count words, characters, sentences and paragraphs as you type. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/word-counter" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="Word Counter Online - DailyTools Hub" />
+  <meta property="og:description" content="Count words, characters, sentences and paragraphs as you type. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/word-counter" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Word Counter", "description": "Count words, characters, sentences and paragraphs as you type.", "url": "https://dailytools-hub.vercel.app/tools/word-counter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a limit to how much text I can paste?", "acceptedAnswer": {"@type": "Answer", "text": "No hard limit, though very long text may slow down your browser."}}, {"@type": "Question", "name": "Does it count spaces as characters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the character count includes spaces. A separate count without spaces is also shown."}}, {"@type": "Question", "name": "Is my text stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No, everything happens locally in your browser and nothing is saved or uploaded."}}, {"@type": "Question", "name": "Can I use this for essays and assignments?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it works well for checking word counts on essays, articles and social posts."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Text Tools", "item": "https://dailytools-hub.vercel.app/categories/text-tools"}, {"@type": "ListItem", "position": 3, "name": "Word Counter", "item": "https://dailytools-hub.vercel.app/tools/word-counter"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/text-tools/index.html">Text Tools</a> <span class="crumb-sep">/</span> <span aria-current="page">Word Counter</span></nav>
+      <h1>Word Counter</h1>
+      <p class="lead-text">Word Counter gives you a live count of words, characters, sentences and paragraphs as you type or paste text. It's built for writers, students and anyone working against a word limit.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <textarea id="wc-text" class="textarea-input" rows="10" placeholder="Start typing or paste your text here..."></textarea>
+        <div class="stat-row">
+          <div class="stat-box"><span id="wc-words">0</span><label>Words</label></div>
+          <div class="stat-box"><span id="wc-chars">0</span><label>Characters</label></div>
+          <div class="stat-box"><span id="wc-chars-ns">0</span><label>Chars (no spaces)</label></div>
+          <div class="stat-box"><span id="wc-sentences">0</span><label>Sentences</label></div>
+          <div class="stat-box"><span id="wc-paragraphs">0</span><label>Paragraphs</label></div>
+        </div>
+        <button id="wc-clear" class="btn-secondary">Clear</button>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use Word Counter</h2>
+        <ol class="styled-list"><li>Type or paste your text into the box.</li><li>Counts update automatically as you type.</li><li>Use the Clear button to start over.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Real-time word and character counts</li><li>Sentence and paragraph counts</li><li>No sign-up, works instantly</li><li>Nothing you type is sent anywhere</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use Word Counter</h2>
+        <ul class="styled-list"><li>Checking an essay meets a word count requirement</li><li>Writing within a social media character limit</li><li>Tracking sentence and paragraph length while editing</li><li>Estimating reading time for an article</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is there a limit to how much text I can paste?</summary>
+          <p>No hard limit, though very long text may slow down your browser.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does it count spaces as characters?</summary>
+          <p>Yes, the character count includes spaces. A separate count without spaces is also shown.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my text stored anywhere?</summary>
+          <p>No, everything happens locally in your browser and nothing is saved or uploaded.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use this for essays and assignments?</summary>
+          <p>Yes, it works well for checking word counts on essays, articles and social posts.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/case-converter/index.html">
+          <div class="tool-card-icon">📝</div>
+          <h3>Case Converter</h3>
+          <p>Convert text to UPPERCASE, lowercase, Title Case or Sentence case.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/remove-duplicate-lines/index.html">
+          <div class="tool-card-icon">📝</div>
+          <h3>Remove Duplicate Lines</h3>
+          <p>Clean up a list by removing repeated lines instantly.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const text = document.getElementById('wc-text');
+      const words = document.getElementById('wc-words');
+      const chars = document.getElementById('wc-chars');
+      const charsNs = document.getElementById('wc-chars-ns');
+      const sentences = document.getElementById('wc-sentences');
+      const paragraphs = document.getElementById('wc-paragraphs');
+      function update(){
+        const v = text.value;
+        const wordMatches = v.trim().length ? v.trim().split(/\s+/) : [];
+        words.textContent = wordMatches.length;
+        chars.textContent = v.length;
+        charsNs.textContent = v.replace(/\s/g,'').length;
+        const sentMatches = v.split(/[.!?]+/).filter(s => s.trim().length>0);
+        sentences.textContent = sentMatches.length;
+        const paraMatches = v.split(/\n+/).filter(p => p.trim().length>0);
+        paragraphs.textContent = paraMatches.length;
+      }
+      text.addEventListener('input', update);
+      document.getElementById('wc-clear').addEventListener('click', function(){
+        text.value=''; update();
+      });
+      update();
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>

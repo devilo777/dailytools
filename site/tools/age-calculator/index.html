@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Age Calculator Online - DailyTools Hub</title>
+  <meta name="description" content="Find your exact age in years, months and days from your birth date. Free, fast and works right in your browser." />
+  <link rel="canonical" href="https://dailytools-hub.vercel.app/tools/age-calculator" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="../../images/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <meta property="og:title" content="Age Calculator Online - DailyTools Hub" />
+  <meta property="og:description" content="Find your exact age in years, months and days from your birth date. Free, fast and works right in your browser." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dailytools-hub.vercel.app/tools/age-calculator" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Age Calculator", "description": "Find your exact age in years, months and days from your birth date.", "url": "https://dailytools-hub.vercel.app/tools/age-calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it account for leap years?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculation is based on real calendar dates, so leap years are handled correctly."}}, {"@type": "Question", "name": "Can I calculate age as of a future or past date instead of today?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, change the 'as of' date to any date you like."}}, {"@type": "Question", "name": "Is my birth date stored?", "acceptedAnswer": {"@type": "Answer", "text": "No, the calculation happens locally in your browser and nothing is saved."}}, {"@type": "Question", "name": "Why do years, months and days sometimes look different from a simple year subtraction?", "acceptedAnswer": {"@type": "Answer", "text": "A simple subtraction of birth year from the current year ignores whether the birthday has occurred yet this year \u2014 this tool accounts for that."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dailytools-hub.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://dailytools-hub.vercel.app/categories/calculators"}, {"@type": "ListItem", "position": 3, "name": "Age Calculator", "item": "https://dailytools-hub.vercel.app/tools/age-calculator"}]}</script>
+</head>
+<body class="">
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+        <nav class="desktop-nav">
+          <a href="../../tools/index.html">Tools</a>
+          <a href="../../tools/index.html#categories">Categories</a>
+          <a href="../../tools/index.html#popular">Popular</a>
+          <a href="../../about/index.html">About</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">&#9789;</button>
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="../../index.html">Home</a>
+        <a href="../../tools/index.html">All Tools</a>
+        <a href="../../categories/image-tools/index.html">Image Tools</a>
+        <a href="../../categories/text-tools/index.html">Text Tools</a>
+        <a href="../../categories/calculators/index.html">Calculators</a>
+        <a href="../../categories/converters/index.html">Converters</a>
+        <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+        <a href="../../categories/generators/index.html">Generators</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../privacy/index.html">Privacy</a>
+        <a href="../../terms/index.html">Terms</a>
+      </div>
+    </header>
+    
+<main>
+
+    <div class="page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a> <span class="crumb-sep">/</span> <a href="../../categories/calculators/index.html">Calculators</a> <span class="crumb-sep">/</span> <span aria-current="page">Age Calculator</span></nav>
+      <h1>Age Calculator</h1>
+      <p class="lead-text">Age Calculator works out your exact age — or the time between any two dates — down to the year, month and day. Simply pick a birth date to get the result instantly.</p>
+
+      <section class="tool-shell">
+        
+      <div class="tool-panel">
+        <div class="field-row two-col">
+          <div><label class="field-label" for="ac-dob">Date of birth</label><input id="ac-dob" type="date" class="text-input" /></div>
+          <div><label class="field-label" for="ac-asof">As of date</label><input id="ac-asof" type="date" class="text-input" /></div>
+        </div>
+        <button id="ac-run" class="btn-primary">Calculate Age</button>
+        <div id="ac-result" class="result-box"></div>
+      </div>
+    
+      </section>
+
+      <section class="content-section">
+        <h2>How to use Age Calculator</h2>
+        <ol class="styled-list"><li>Select your date of birth.</li><li>Optionally change the 'as of' date (defaults to today).</li><li>View your exact age in years, months and days.</li></ol>
+      </section>
+
+      <section class="content-section">
+        <h2>Features</h2>
+        <ul class="styled-list"><li>Exact age in years, months and days</li><li>Custom 'as of' date support</li><li>Total days lived also shown</li><li>No sign-up required</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>When to use Age Calculator</h2>
+        <ul class="styled-list"><li>Checking eligibility ages for forms or applications</li><li>Working out age for a certificate or ID</li><li>Calculating time between two important dates</li><li>Curiosity about total days lived</li></ul>
+      </section>
+
+      <section class="content-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does it account for leap years?</summary>
+          <p>Yes, the calculation is based on real calendar dates, so leap years are handled correctly.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I calculate age as of a future or past date instead of today?</summary>
+          <p>Yes, change the 'as of' date to any date you like.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my birth date stored?</summary>
+          <p>No, the calculation happens locally in your browser and nothing is saved.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why do years, months and days sometimes look different from a simple year subtraction?</summary>
+          <p>A simple subtraction of birth year from the current year ignores whether the birthday has occurred yet this year — this tool accounts for that.</p>
+        </details></div>
+      </section>
+
+      <section class="content-section">
+        <h2>Related Tools</h2>
+        <div class="tool-grid-cards">
+        <a class="tool-card" href="../../tools/percentage-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>Percentage Calculator</h3>
+          <p>Calculate percentages, percentage change and percentage of a number.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a>
+        <a class="tool-card" href="../../tools/bmi-calculator/index.html">
+          <div class="tool-card-icon">🔢</div>
+          <h3>BMI Calculator</h3>
+          <p>Calculate Body Mass Index using metric or imperial units.</p>
+          <span class="tool-card-link">Open Tool &#8594;</span>
+        </a></div>
+      </section>
+    </div>
+    <script>
+    (function(){
+      const dob = document.getElementById('ac-dob');
+      const asof = document.getElementById('ac-asof');
+      const today = new Date();
+      asof.valueAsDate = today;
+      document.getElementById('ac-run').addEventListener('click', function(){
+        if(!dob.value){ return; }
+        const start = new Date(dob.value);
+        const end = asof.value ? new Date(asof.value) : new Date();
+        let years = end.getFullYear() - start.getFullYear();
+        let months = end.getMonth() - start.getMonth();
+        let days = end.getDate() - start.getDate();
+        if(days<0){
+          months -= 1;
+          const prevMonth = new Date(end.getFullYear(), end.getMonth(), 0);
+          days += prevMonth.getDate();
+        }
+        if(months<0){ years -= 1; months += 12; }
+        const totalDays = Math.floor((end-start)/(1000*60*60*24));
+        document.getElementById('ac-result').innerHTML =
+          '<strong>' + years + '</strong> years, <strong>' + months + '</strong> months, <strong>' + days + '</strong> days<br>' +
+          '<span class="hint-text">Total days: ' + totalDays.toLocaleString() + '</span>';
+      });
+    })();
+    </script>
+    
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="../../index.html" class="logo">Daily<span>Tools</span> Hub</a>
+          <p>Free, fast, browser-based tools for everyday digital tasks.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="../../categories/image-tools/index.html">Image Tools</a>
+          <a href="../../categories/text-tools/index.html">Text Tools</a>
+          <a href="../../categories/calculators/index.html">Calculators</a>
+          <a href="../../categories/converters/index.html">Converters</a>
+          <a href="../../categories/developer-tools/index.html">Developer Tools</a>
+          <a href="../../categories/generators/index.html">Generators</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="../../about/index.html">About</a>
+          <a href="../../contact/index.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="../../privacy/index.html">Privacy Policy</a>
+          <a href="../../terms/index.html">Terms of Service</a>
+          <a href="../../cookies/index.html">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 DailyTools Hub. All rights reserved.</div>
+    </footer>
+    
+<script src="../../js/main.js"></script>
+</body>
+</html>
